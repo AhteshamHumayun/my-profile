@@ -1,0 +1,58 @@
+
+
+    .myimage
+      {
+        width:200px; height:200px;
+      }
+    .stages
+    {
+        text-align: center;
+        background-color: aquamarine;
+        border:2px solid;
+        border-style: dotted;
+        color: #ff009d;
+    }
+    .motcha
+    {
+        color: #66bfbf;
+    }  
+    .name
+    {
+     font-size: 30px;
+    }   
+    .table
+    {
+     font-size: 15px;
+  
+    }
+    
+    .myself {
+      background-color: azure;
+    }
+
+    .bgcolor
+    {
+      background-color: chocolate;
+    }
+    hr
+    {
+      border-style: none;
+      border-top-style: dotted;
+      border-color: grey;
+      border-width: 10px;
+      width: 10%;
+    }
+    body
+    {
+        background-color: azure;
+    }
+    img{
+      width: 200px;
+      height: 200px;
+    }
+
+
+
+
+
+
